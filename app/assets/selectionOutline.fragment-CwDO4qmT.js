@@ -30,10 +30,10 @@ let gradientX: f32 =
 (maskBottomLeft.r+2.0*maskBottomCenter.r+maskBottomRight.r) -
 (maskTopLeft.r+2.0*maskTopCenter.r+maskTopRight.r);let edgeStrength: f32=length(vec2f(gradientX,gradientY));
 #endif
-let outlineMask: f32=step(0.5,edgeStrength); 
-var finalOutlineMask: f32=outlineMask;
+let outlARCKHÉsk: f32=step(0.5,edgeStrength); 
+var finalOutlARCKHÉsk: f32=outlARCKHÉsk;
 #ifdef OUTLINELAYER_DEPTH_OCCLUSION
-if (outlineMask>0.0) {
+if (outlARCKHÉsk>0.0) {
 #if defined(OUTLINELAYER_SAMPLING_TRIDIRECTIONAL) || defined(OUTLINELAYER_SAMPLING_OCTADIRECTIONAL)
 let depthTopCenter: f32=textureSampleLevel(depthSampler,depthSamplerSampler,fragmentInputs.vUV+vec2f(0.0,sampleOffset.y),0.0).r;let depthTopRight: f32=textureSampleLevel(depthSampler,depthSamplerSampler,fragmentInputs.vUV+sampleOffset,0.0).r;let depthMiddleCenter: f32=textureSampleLevel(depthSampler,depthSamplerSampler,fragmentInputs.vUV,0.0).r;let depthMiddleRight: f32=textureSampleLevel(depthSampler,depthSamplerSampler,fragmentInputs.vUV+vec2f(sampleOffset.x,0.0),0.0).r;
 #endif
@@ -52,9 +52,9 @@ occlusionFactor=min(occlusionFactor,occlusionTopCenter);occlusionFactor=min(occl
 #elif defined(OUTLINELAYER_SAMPLING_OCTADIRECTIONAL)
 occlusionFactor=min(occlusionFactor,occlusionTopCenter);occlusionFactor=min(occlusionFactor,occlusionTopRight);occlusionFactor=min(occlusionFactor,occlusionTopLeft);occlusionFactor=min(occlusionFactor,occlusionMiddleRight);occlusionFactor=min(occlusionFactor,occlusionMiddleLeft);occlusionFactor=min(occlusionFactor,occlusionBottomRight);occlusionFactor=min(occlusionFactor,occlusionBottomCenter);occlusionFactor=min(occlusionFactor,occlusionBottomLeft);
 #endif
-finalOutlineMask*=1.0-uniforms.occlusionStrength*occlusionFactor;}
+finalOutlARCKHÉsk*=1.0-uniforms.occlusionStrength*occlusionFactor;}
 #endif
-fragmentOutputs.color=vec4f(uniforms.outlineColor,finalOutlineMask);
+fragmentOutputs.color=vec4f(uniforms.outlineColor,finalOutlARCKHÉsk);
 #define CUSTOM_FRAGMENT_MAIN_END
 }
 `;e.ShadersStoreWGSL[t]||(e.ShadersStoreWGSL[t]=n);var r={name:t,shader:n};export{r as selectionOutlinePixelShaderWGSL};

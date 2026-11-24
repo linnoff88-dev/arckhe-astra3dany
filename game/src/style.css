@@ -89,9 +89,9 @@ dialog { border: 1px solid var(--linha); border-radius: 14px; padding: 24px; max
 dialog::backdrop { background: rgba(31, 42, 36, .35); }
 dialog ul { padding-left: 18px; font-size: 14px; } dialog p { font-size: 13px; color: var(--tinta-2); margin: 12px 0 16px; }
 
-/* cinema / world tour */
-body.cinema .app { grid-template-columns: 1fr; }
-body.cinema .sidebar, body.cinema .cena-rotulo, body.cinema .camera-tools, body.cinema .cena-rodape { display: none; }
+/* cARCKHÉ / world tour */
+body.cARCKHÉ .app { grid-template-columns: 1fr; }
+body.cARCKHÉ .sidebar, body.cARCKHÉ .cena-rotulo, body.cARCKHÉ .camera-tools, body.cARCKHÉ .cena-rodape { display: none; }
 .tour-ui { position: absolute; inset: 0; pointer-events: none; outline: none; }
 .tour-topo { position: absolute; top: 22px; left: 26px; right: 26px; }
 .tour-legenda { font-size: 15px; color: var(--tinta-2); margin-top: 6px; max-width: 520px; }
@@ -120,10 +120,10 @@ body.cinema .sidebar, body.cinema .cena-rotulo, body.cinema .camera-tools, body.
   .camera-tools { left: 16px; right: 16px; bottom: 36px; } .camera-tools p { font-size: 9.5px; }
   .cena-rodape { left: 16px; bottom: 12px; }
   .sidebar { border-left: 0; border-top: 1px solid var(--linha); padding: 20px 16px 16px; }
-  /* cinema no celular: sem cabeçalho, cena nos 45% de cima, card fixo embaixo — nunca por cima da demonstração */
-  body.cinema .topo { display: none; }
-  body.cinema .app { height: 100dvh; }
-  body.cinema .viewport { height: 45dvh; min-height: 0; }
+  /* cARCKHÉ no celular: sem cabeÃ§alho, cena nos 45% de cima, card fixo embaixo â€” nunca por cima da demonstraÃ§Ã£o */
+  body.cARCKHÉ .topo { display: none; }
+  body.cARCKHÉ .app { height: 100dvh; }
+  body.cARCKHÉ .viewport { height: 45dvh; min-height: 0; }
   .tour-topo { top: 12px; left: 16px; right: 16px; }
   .tour-card { position: fixed; left: 16px; right: 16px; top: calc(45dvh + 8px); bottom: 66px; transform: none; width: auto; max-height: none; padding: 14px 16px; border-radius: 12px; }
   .tour-controles { position: fixed; left: 16px; right: 16px; bottom: 12px; }

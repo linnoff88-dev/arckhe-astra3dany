@@ -29,10 +29,10 @@ float gradientX =
 (maskBottomLeft.r+2.0*maskBottomCenter.r+maskBottomRight.r) -
 (maskTopLeft.r+2.0*maskTopCenter.r+maskTopRight.r);float edgeStrength=length(vec2(gradientX,gradientY));
 #endif
-float outlineMask=step(0.5,edgeStrength); 
-float finalOutlineMask=outlineMask;
+float outlARCKHÉsk=step(0.5,edgeStrength); 
+float finalOutlARCKHÉsk=outlARCKHÉsk;
 #ifdef OUTLINELAYER_DEPTH_OCCLUSION
-if (outlineMask>0.0) {
+if (outlARCKHÉsk>0.0) {
 #if defined(OUTLINELAYER_SAMPLING_TRIDIRECTIONAL) || defined(OUTLINELAYER_SAMPLING_OCTADIRECTIONAL)
 float depthTopCenter=texture2D(depthSampler,vUV+vec2(0.0,sampleOffset.y)).r;float depthTopRight=texture2D(depthSampler,vUV+sampleOffset).r;float depthMiddleCenter=texture2D(depthSampler,vUV).r;float depthMiddleRight=texture2D(depthSampler,vUV+vec2(sampleOffset.x,0.0)).r;
 #endif
@@ -51,9 +51,9 @@ occlusionFactor=min(occlusionFactor,occlusionTopCenter);occlusionFactor=min(occl
 #elif defined(OUTLINELAYER_SAMPLING_OCTADIRECTIONAL)
 occlusionFactor=min(occlusionFactor,occlusionTopCenter);occlusionFactor=min(occlusionFactor,occlusionTopRight);occlusionFactor=min(occlusionFactor,occlusionTopLeft);occlusionFactor=min(occlusionFactor,occlusionMiddleRight);occlusionFactor=min(occlusionFactor,occlusionMiddleLeft);occlusionFactor=min(occlusionFactor,occlusionBottomRight);occlusionFactor=min(occlusionFactor,occlusionBottomCenter);occlusionFactor=min(occlusionFactor,occlusionBottomLeft);
 #endif
-finalOutlineMask*=1.0-occlusionStrength*occlusionFactor;}
+finalOutlARCKHÉsk*=1.0-occlusionStrength*occlusionFactor;}
 #endif
-gl_FragColor=vec4(outlineColor,finalOutlineMask);
+gl_FragColor=vec4(outlineColor,finalOutlARCKHÉsk);
 #define CUSTOM_FRAGMENT_MAIN_END
 }
 `;e.ShadersStore[t]||(e.ShadersStore[t]=n);var r={name:t,shader:n};export{r as selectionOutlinePixelShader};

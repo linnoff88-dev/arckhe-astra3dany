@@ -1,10 +1,10 @@
-﻿# astra3dany â€” um mundo 3D pra ensinar qualquer coisa
+# astra3dany â€” um mundo 3D pra ensinar qualquer coisa
 
 **ðŸ‡§ðŸ‡· [PortuguÃªs](README.md) Â· ðŸ‡ºðŸ‡¸ [English](README.en.md) Â· ðŸ‡ªðŸ‡¸ [EspaÃ±ol](README.es.md)**
 
-[![astra3dany](guia/assets/banner.jpg)](https://inematds.github.io/astra3dany/guia/)
+[![astra3dany](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/
 
-**Ao vivo:** https://inematds.github.io/astra3dany/app/ Â· **Guia de uso:** https://inematds.github.io/astra3dany/guia/
+**Ao vivo:** https://linnoff88-dev.github.io/ Â· **Guia de uso:** https://linnoff88-dev.github.io/
 
 Um "mundo de aprendizagem" em miniatura, no browser: trÃªs estaÃ§Ãµes, um mascote-guia, um World Tour ritmado e exploraÃ§Ã£o livre.
 Cada estaÃ§Ã£o mostra **uma ideia acontecendo** (antes â†’ depois) com um card que explica o que vocÃª vÃª, o que estÃ¡ acontecendo e o que lembrar.
@@ -21,7 +21,7 @@ Segue a receita do field guide **Build a Learning World** (Mark Kashef, comunida
 
 ## ðŸ“– Guia de uso
 
-Guia completo (landing + passo a passo): **https://inematds.github.io/astra3dany/guia/**
+Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/
 
 ## InstalaÃ§Ã£o
 
@@ -32,7 +32,7 @@ PrÃ©-requisitos:
 - Nada de backend, chave de API, banco ou Blender: o site Ã© 100% estÃ¡tico.
 
 ```bash
-git clone https://github.com/inematds/astra3dany.git
+git clone https://github.com/linnoff88-dev/astra3dany.git
 cd astra3dany/game
 npm ci                 # instala exatamente as versÃµes do package-lock (Vite 8.2.2, Babylon.js 9.25.0)
 npm run dev            # servidor de desenvolvimento em http://127.0.0.1:43220
@@ -50,7 +50,7 @@ Sem internet o `npm run dev` funciona normalmente depois do `npm ci`; nenhum ass
 
 ## Uso
 
-**Abrir:** https://inematds.github.io/astra3dany/app/ (ou o `npm run dev`). Acrescente `?diagnostics` Ã  URL pra ver fps, p95 e resoluÃ§Ã£o de render no canto do palco.
+**Abrir:** https://linnoff88-dev.github.io/ (ou o `npm run dev`). Acrescente `?diagnostics` Ã  URL pra ver fps, p95 e resoluÃ§Ã£o de render no canto do palco.
 
 **World Tour** (botÃ£o laranja): ~60 segundos guiados. Por estaÃ§Ã£o: chegada (3 s) â†’ aproximaÃ§Ã£o (3 s) â†’ demonstraÃ§Ã£o (6 s) â†’ resultado parado (5 s); no fim, o recap com os trÃªs hÃ¡bitos.
 - *Pausar / Retomar* congela cÃ¢mera e demonstraÃ§Ã£o (tambÃ©m pela barra de espaÃ§o ou pelo link "Pausar pra ler" no card).
@@ -96,8 +96,8 @@ Regra do guia: *mude o assunto, mantenha a receita*. Uma estaÃ§Ã£o = um prin
 
 `npm run build` gera `app/` (estÃ¡tico, caminhos relativos). O repositÃ³rio serve pelo **GitHub Pages a partir da raiz da branch `main`**, entÃ£o basta commitar `app/` e o `guia/` e fazer push:
 
-- App: `https://inematds.github.io/astra3dany/app/`
-- Guia: `https://inematds.github.io/astra3dany/guia/`
+- App: `https://linnoff88-dev.github.io/
+- Guia: `https://linnoff88-dev.github.io/
 
 Serve igualmente em Vercel, Netlify ou Here.Now apontando pra pasta `app/`. Publique sempre o build que foi inspecionado no `npm run preview`.
 
@@ -125,4 +125,4 @@ Receita, ritmo e checklist: [Build a Learning World](https://build-a-learning-wo
 
 ---
 
-Projeto adaptado da comunidade INEMA TDS - Marca Arckhe
+Projeto adaptado da comunidade ARCKHÉ TDS - Marca Arckhe
