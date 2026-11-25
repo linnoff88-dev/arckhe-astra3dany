@@ -1,6 +1,6 @@
 ﻿# astra3dany â€” a 3D world for teaching anything
 
-**ðŸ‡§ðŸ‡· [PortuguÃªs](README.md) Â· ðŸ‡ºðŸ‡¸ [English](README.en.md) Â· ðŸ‡ªðŸ‡¸ [EspaÃ±ol](README.es.md)**
+**ðŸ‡§ðŸ‡· [Português](README.md) Â· ðŸ‡ºðŸ‡¸ [English](README.en.md) Â· ðŸ‡ªðŸ‡¸ [Espaê±ol](README.es.md)**
 
 [![astra3dany](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/
 
@@ -54,7 +54,7 @@ Other commands, always from inside `game/`:
 
 **World Tour** (orange button): ~60 guided seconds. For each station: arrival (3 s) â†’ approach (3 s) â†’ demonstration (6 s) â†’ static result (5 s); at the end, a recap of the three habits.
 - *Pause / Resume* freezes the camera and demonstration (also available with the space bar or the â€œPause to readâ€ link on the card).
-- *Restart* returns to the beginning; *0,75Ã— / 1Ã—* changes the speed; *Exit* or `Esc` returns to the overview.
+- *Restart* returns to the beginning; *0,75ê— / 1ê—* changes the speed; *Exit* or `Esc` returns to the overview.
 - On desktop, the card is on the right and the scene is rendered beside it; on mobile, the card is below. The card never covers the demonstration.
 
 **Explore at your own pace:** click a pedestal (or buttons 01/02/03).

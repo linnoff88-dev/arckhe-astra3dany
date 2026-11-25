@@ -1,5 +1,5 @@
-// Estação 1 — O portão. Pedido 1 chega ao portão fechado e é desviado pra revisão.
-// Pedido 2 passa na checagem: o portão abre e a roda (ação) gira. Duas peças distintas: uma falha não "vira" sucesso.
+// Estaçêo 1 — O portêo. Pedido 1 chega ao portêo fechado e é desviado pra revisêo.
+// Pedido 2 passa na checagem: o portêo abre e a roda (açêo) gira. Duas peças distintas: uma falha nêo "vira" sucesso.
 import { Vector3, TransformNode } from '@babylonjs/core';
 
 const lerp = (a, b, k) => a + (b - a) * k;
@@ -23,8 +23,8 @@ export function criarPortao(ctx, pedestal) {
   const bandeja = ctx.box('p-bandeja', [0.66, 0.05, 0.28], [0.42, 0.1, 0.42], mats.cinza, { parent: raiz, receive: true });
 
   const placaCheck = ctx.placa('p-placa-check', [0, 0.95, 0], 0.78, 0.18, 'CHECAGEM', { parent: raiz, fundo: '#1c211f', fonte: 0.55 });
-  ctx.placa('p-placa-acao', [0, 0.84, -0.62], 0.44, 0.16, 'AÇÃO', { parent: raiz, fundo: '#2f5b47', fonte: 0.55 });
-  ctx.placa('p-placa-rev', [0.66, 0.5, 0.28], 0.5, 0.16, 'REVISÃO', { parent: raiz, fundo: '#c65a3c', fonte: 0.55 });
+  ctx.placa('p-placa-acao', [0, 0.84, -0.62], 0.44, 0.16, 'AÇêO', { parent: raiz, fundo: '#2f5b47', fonte: 0.55 });
+  ctx.placa('p-placa-rev', [0.66, 0.5, 0.28], 0.5, 0.16, 'REVISêO', { parent: raiz, fundo: '#c65a3c', fonte: 0.55 });
 
   const pedidoA = ctx.box('p-pedidoA', [0, 0.15, 0.7], [0.22, 0.22, 0.22], mats.amarelo, { parent: raiz });
   const pedidoB = ctx.box('p-pedidoB', [0, 0.15, 1.02], [0.22, 0.22, 0.22], mats.amarelo, { parent: raiz });
@@ -36,9 +36,9 @@ export function criarPortao(ctx, pedestal) {
     barra.position.y = 0.36; roda.rotation.x = 0; bandeja.material = mats.cinza; placaCheck.set('CHECAGEM');
   }
   function update(t) {
-    // 0–1.5 pedido A chega ao portão fechado
+    // 0–1.5 pedido A chega ao portêo fechado
     pedidoA.position.z = lerp(0.7, 0.16, faixa(t, 0, 1.5));
-    // 1.5–2.8 falha: A é desviado pra bandeja de revisão (pulinho lateral)
+    // 1.5–2.8 falha: A é desviado pra bandeja de revisêo (pulinho lateral)
     if (t > 1.5) {
       const k = faixa(t, 1.5, 2.8);
       pedidoA.position.x = lerp(0, 0.66, k); pedidoA.position.z = lerp(0.16, 0.28, k);

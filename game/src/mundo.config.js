@@ -1,31 +1,31 @@
 // DADOS do mundo. Sem Babylon aqui: trocar o assunto é editar este arquivo.
-// Cada estação = um princípio + uma metáfora física + UMA mudança visível (antes → depois).
+// Cada estaçêo = um princípio + uma metáfora física + UMA mudança visível (antes → depois).
 // `demo` é o módulo em src/estacoes/ que constrói a mecânica; o texto fica todo aqui.
 
 export const MUNDO = {
   marca: 'astra3dany',
   titulo: 'IA no dia a dia',
   subtitulo: 'Três hábitos que evitam problemas.',
-  intro: 'Três máquinas pequenas. Três hábitos úteis. Um guia te leva de estação em estação e mostra cada ideia acontecendo.',
+  intro: 'Três máquinas pequenas. Três hábitos úteis. Um guia te leva de estaçêo em estaçêo e mostra cada ideia acontecendo.',
   publico: 'adultos que começam a usar IA no trabalho',
   mascote: { nome: 'Any', glb: null, cor: '#e0973a', corEscura: '#b46f21' },
-  // Ritmo por estação (segundos): chegar → aproximar → demonstrar → segurar.
+  // Ritmo por estaçêo (segundos): chegar → aproximar → demonstrar → segurar.
   ritmo: { intro: 3, chegar: 3, aproximar: 3, demo: 6, segurar: 5, saida: 6 },
   estacoes: [
     {
       id: 'portao', demo: 'portao', x: -3,
-      nome: 'O portão', curto: 'Portão',
+      nome: 'O portêo', curto: 'Portêo',
       principio: 'Confirme antes de agir',
-      titulo: 'Uma checagem que pode parar uma ação.',
-      subtitulo: 'Um pedido encontra uma checagem. A ação espera.',
-      explicacao: 'O bloco amarelo é um pedido feito à IA. O portão é uma checagem obrigatória. A roda é a ação: enviar, pagar, apagar.',
-      sequencia: ['Pedido', 'Checagem', 'Ação'],
-      chegando: 'Veja o pedido se aproximar do portão.',
-      aproximando: 'Damos a volta no portão pra ver a checagem e a ação.',
+      titulo: 'Uma checagem que pode parar uma açêo.',
+      subtitulo: 'Um pedido encontra uma checagem. A açêo espera.',
+      explicacao: 'O bloco amarelo é um pedido feito à IA. O portêo é uma checagem obrigatória. A roda é a açêo: enviar, pagar, apagar.',
+      sequencia: ['Pedido', 'Checagem', 'Açêo'],
+      chegando: 'Veja o pedido se aproximar do portêo.',
+      aproximando: 'Damos a volta no portêo pra ver a checagem e a açêo.',
       observacoes: [
-        [1.5, 'O pedido se aproxima. O portão continua fechado.'],
-        [2.8, 'Checagem falhou: o pedido é desviado pra revisão, antes da ação.'],
-        [6, 'Checagem passou: o portão abre e a ação roda.'],
+        [1.5, 'O pedido se aproxima. O portêo continua fechado.'],
+        [2.8, 'Checagem falhou: o pedido é desviado pra revisêo, antes da açêo.'],
+        [6, 'Checagem passou: o portêo abre e a açêo roda.'],
       ],
       takeaway: 'Peça pra IA confirmar antes de agir: enviar, pagar, apagar.',
       camera: {
@@ -39,14 +39,14 @@ export const MUNDO = {
       nome: 'As gavetas', curto: 'Gavetas',
       principio: 'Dê contexto onde a IA lê',
       titulo: 'Guarde as instruções onde todo mundo lê.',
-      subtitulo: 'Instruções compartilhadas vão pra onde o time (e a IA) usa.',
-      explicacao: 'O card amarelo são as instruções do trabalho. As gavetas são pessoal, projeto e tarefa. As duas luzes são colegas de time.',
+      subtitulo: 'Instruções compartilhadas vêo pra onde o time (e a IA) usa.',
+      explicacao: 'O card amarelo sêo as instruções do trabalho. As gavetas sêo pessoal, projeto e tarefa. As duas luzes sêo colegas de time.',
       sequencia: ['Instruções', 'Gaveta do projeto', 'Os dois colegas'],
       chegando: 'Veja pra onde vai o card de instruções.',
       aproximando: 'De cima fica mais fácil enxergar dentro das gavetas.',
       observacoes: [
         [2.2, 'O card de instruções entra na gaveta do projeto.'],
-        [6, 'Os dois colegas recebem a mesma orientação do projeto.'],
+        [6, 'Os dois colegas recebem a mesma orientaçêo do projeto.'],
       ],
       takeaway: 'Guarde as instruções do projeto num lugar só. Todo mundo, e a IA, lê o mesmo.',
       camera: {
@@ -60,16 +60,16 @@ export const MUNDO = {
       nome: 'A conferência', curto: 'Conferência',
       principio: 'Confira a fonte',
       titulo: 'Campos certinhos podem guardar fatos errados.',
-      subtitulo: 'Uma resposta encontra a sua fonte. O que não tem fonte fica em aberto.',
+      subtitulo: 'Uma resposta encontra a sua fonte. O que nêo tem fonte fica em aberto.',
       explicacao: 'A placa da esquerda é a resposta da IA. A da direita é a fonte. Os dois selos conferem formato e fonte.',
       sequencia: ['Resposta', 'Fonte', 'Resposta conferida'],
       chegando: 'A fonte diz 20 + 30 + 40. A resposta bate?',
       aproximando: 'Chegamos mais perto pra comparar a resposta com a fonte.',
       observacoes: [
         [3, 'O formato passa. Agora comparamos a resposta com a fonte.'],
-        [6, 'O total vira 90. A data não tem fonte, então fica em aberto.'],
+        [6, 'O total vira 90. A data nêo tem fonte, entêo fica em aberto.'],
       ],
-      takeaway: 'Resposta bem formatada não é resposta certa. Confira contas e fontes.',
+      takeaway: 'Resposta bem formatada nêo é resposta certa. Confira contas e fontes.',
       dados: { fonte: '20 + 30 + 40 = 90', antes: { total: '100', data: '12/03' }, depois: { total: '90', data: 'desconhecida' } },
       camera: {
         wide: { position: [4.2, 2.6, 4.4], target: [3, 0.9, 0.1], fov: 43 },

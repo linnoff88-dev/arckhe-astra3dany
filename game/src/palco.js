@@ -1,4 +1,4 @@
-// Palco: chão, pedestais, luzes, sombras, materiais e helpers de geometria/placas.
+// Palco: chêo, pedestais, luzes, sombras, materiais e helpers de geometria/placas.
 import {
   Vector3, Color3, MeshBuilder, StandardMaterial, HemisphericLight, DirectionalLight, ShadowGenerator, DynamicTexture, TransformNode,
 } from '@babylonjs/core';
@@ -74,7 +74,7 @@ export function criarPalco(scene) {
     return { mesh: plano, set };
   };
 
-  // Chão e fundo — estúdio claro, sem sala fechada.
+  // Chêo e fundo — estúdio claro, sem sala fechada.
   const chao = MeshBuilder.CreateGround('chao', { width: 26, height: 18 }, scene);
   chao.material = mats.chao; chao.receiveShadows = true;
   const degrau = ctx.box('degrau', [0, 0.06, -3.3], [13, 0.12, 2.2], mats.pedra, { receive: true });

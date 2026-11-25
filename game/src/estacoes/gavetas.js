@@ -1,5 +1,5 @@
-// Estação 2 — As gavetas. O card de instruções entra na gaveta do PROJETO e os dois colegas ficam conectados.
-// Metáfora visual de onde guardar orientação compartilhada; não é sincronização de arquivos.
+// Estaçêo 2 — As gavetas. O card de instruções entra na gaveta do PROJETO e os dois colegas ficam conectados.
+// Metáfora visual de onde guardar orientaçêo compartilhada; nêo é sincronizaçêo de arquivos.
 import { Vector3, TransformNode } from '@babylonjs/core';
 
 const lerp = (a, b, k) => a + (b - a) * k;
