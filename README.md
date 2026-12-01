@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![astra3dany](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-astra3dany/guia/)
+[![astra3dany](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-astra3dany/guia/index.html)
 
 **Ao vivo:** https://linnoff88-dev.github.io/arckhe-astra3dany/app/ · **Guia de uso:** https://linnoff88-dev.github.io/arckhe-astra3dany/guia/
 
