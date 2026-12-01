@@ -2,9 +2,9 @@
 
 **ê°Å¸â¡Â§ê°Å¸â¡Â· [PortuguêÂªs](README.md) êÂ· ê°Å¸â¡Âºê°Å¸â¡Â¸ [English](README.en.md) êÂ· ê°Å¸â¡Âªê°Å¸â¡Â¸ [EspaêÂ±ol](README.es.md)**
 
-[![astra3dany](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/
+[![astra3dany](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-astra3dany/
 
-**En vivo:** https://linnoff88-dev.github.io/ êÂ· **GuêÂ­a de uso:** https://linnoff88-dev.github.io/
+**En vivo:** https://linnoff88-dev.github.io/arckhe-astra3dany/ êÂ· **GuêÂ­a de uso:** https://linnoff88-dev.github.io/arckhe-astra3dany/
 
 Un êÂ«mundo de aprendizajeêÂ» en miniatura, en el navegador: tres estaciones, una mascota guêÂ­a, un World Tour con ritmo y exploraciêÂ³n libre.
 Cada estaciêÂ³n muestra **una idea en acciêÂ³n** (antes ê¢â â despuêÂ©s) con una tarjeta que explica quêÂ© ves, quêÂ© estêÂ¡ pasando y quêÂ© debes recordar.
@@ -21,7 +21,7 @@ Sigue la receta de la field guide **Build a Learning World** (Mark Kashef, comun
 
 ## ê°Å¸ââ GuêÂ­a de uso
 
-GuêÂ­a completa (landing + paso a paso): **https://linnoff88-dev.github.io/
+GuêÂ­a completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-astra3dany/
 
 ## InstalaciêÂ³n
 
@@ -32,8 +32,8 @@ Requisitos previos:
 - No requiere backend, clave de API, base de datos ni Blender: el sitio es 100% estêÂ¡tico.
 
 ```bash
-git clone https://github.com/linnoff88-dev/astra3dany.git
-cd astra3dany/game
+git clone https://github.com/linnoff88-dev/arckhe-astra3dany.git
+cd arckhe-astra3dany/game
 npm ci                 # instala exactamente las versiones de package-lock (Vite 8.2.2, Babylon.js 9.25.0)
 npm run dev            # servidor de desarrollo en http://127.0.0.1:43220
 ```
@@ -50,7 +50,7 @@ Sin internet, `npm run dev` funciona normalmente despuêÂ©s de `npm ci`; nin
 
 ## Uso
 
-**Abrir:** https://linnoff88-dev.github.io/ (o `npm run dev`). Agrega `?diagnostics` a la URL para ver los fps, p95 y la resoluciêÂ³n de render en una esquina del escenario.
+**Abrir:** https://linnoff88-dev.github.io/arckhe-astra3dany/ (o `npm run dev`). Agrega `?diagnostics` a la URL para ver los fps, p95 y la resoluciêÂ³n de render en una esquina del escenario.
 
 **World Tour** (botêÂ³n naranja): ~60 segundos guiados. Por estaciêÂ³n: llegada (3 s) ê¢â â acercamiento (3 s) ê¢â â demostraciêÂ³n (6 s) ê¢â â resultado estêÂ¡tico (5 s); al final, el resumen con los tres hêÂ¡bitos.
 - *Pausar / Reanudar* congela la cêÂ¡mara y la demostraciêÂ³n (tambiêÂ©n con la barra espaciadora o con el enlace êÂ«Pausar para leerêÂ» de la tarjeta).
@@ -96,8 +96,8 @@ Regla de la guêÂ­a: *cambia el tema, mantêÂ©n la receta*. Una estaciê
 
 `npm run build` genera `app/` (estêÂ¡tico, rutas relativas). El repositorio se sirve mediante **GitHub Pages desde la raêÂ­z de la rama `main`**, asêÂ­ que basta con hacer commit de `app/` y `guia/` y hacer push:
 
-- App: `https://linnoff88-dev.github.io/
-- GuêÂ­a: `https://linnoff88-dev.github.io/
+- App: `https://linnoff88-dev.github.io/arckhe-astra3dany/
+- GuêÂ­a: `https://linnoff88-dev.github.io/arckhe-astra3dany/
 
 TambiêÂ©n funciona en Vercel, Netlify o Here.Now apuntando a la carpeta `app/`. Publica siempre el build que inspeccionaste con `npm run preview`.
 

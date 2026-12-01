@@ -2,9 +2,9 @@
 
 **ðŸ‡§ðŸ‡· [Português](README.md) Â· ðŸ‡ºðŸ‡¸ [English](README.en.md) Â· ðŸ‡ªðŸ‡¸ [Espaê±ol](README.es.md)**
 
-[![astra3dany](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/
+[![astra3dany](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-astra3dany/
 
-**Live:** https://linnoff88-dev.github.io/ Â· **User guide:** https://linnoff88-dev.github.io/
+**Live:** https://linnoff88-dev.github.io/arckhe-astra3dany/ Â· **User guide:** https://linnoff88-dev.github.io/arckhe-astra3dany/
 
 A miniature â€œlearning worldâ€ in the browser: three stations, a guide mascot, a paced World Tour, and free exploration.
 Each station shows **an idea in action** (before â†’ after) with a card explaining what you see, whatâ€™s happening, and what to remember.
@@ -21,7 +21,7 @@ It follows the **Build a Learning World** field guide recipe (Mark Kashef, Early
 
 ## ðŸ“– User guide
 
-Complete guide (landing page + walkthrough): **https://linnoff88-dev.github.io/
+Complete guide (landing page + walkthrough): **https://linnoff88-dev.github.io/arckhe-astra3dany/
 
 ## Installation
 
@@ -32,8 +32,8 @@ Prerequisites:
 - No backend, API key, database, or Blender required: the site is 100% static.
 
 ```bash
-git clone https://github.com/linnoff88-dev/astra3dany.git
-cd astra3dany/game
+git clone https://github.com/linnoff88-dev/arckhe-astra3dany.git
+cd arckhe-astra3dany/game
 npm ci                 # installs exactly the versions in package-lock (Vite 8.2.2, Babylon.js 9.25.0)
 npm run dev            # development server at http://127.0.0.1:43220
 ```
@@ -50,7 +50,7 @@ Other commands, always from inside `game/`:
 
 ## Usage
 
-**Open:** https://linnoff88-dev.github.io/ (or run `npm run dev`). Add `?diagnostics` to the URL to see fps, p95, and render resolution in the corner of the stage.
+**Open:** https://linnoff88-dev.github.io/arckhe-astra3dany/ (or run `npm run dev`). Add `?diagnostics` to the URL to see fps, p95, and render resolution in the corner of the stage.
 
 **World Tour** (orange button): ~60 guided seconds. For each station: arrival (3 s) â†’ approach (3 s) â†’ demonstration (6 s) â†’ static result (5 s); at the end, a recap of the three habits.
 - *Pause / Resume* freezes the camera and demonstration (also available with the space bar or the â€œPause to readâ€ link on the card).
@@ -96,8 +96,8 @@ The guideâ€™s rule: *change the subject, keep the recipe*. One station = on
 
 `npm run build` generates `app/` (static, relative paths). The repository is served by **GitHub Pages from the root of the `main` branch**, so just commit `app/` and `guia/` and push:
 
-- App: `https://linnoff88-dev.github.io/
-- Guide: `https://linnoff88-dev.github.io/
+- App: `https://linnoff88-dev.github.io/arckhe-astra3dany/
+- Guide: `https://linnoff88-dev.github.io/arckhe-astra3dany/
 
 It also works on Vercel, Netlify, or Here.Now by pointing to the `app/` folder. Always publish the build that was inspected with `npm run preview`.
 

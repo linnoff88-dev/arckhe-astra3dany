@@ -1,6 +1,35 @@
 <!doctype html>
 <html lang="en" class="prompt-root">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f6f3eb"><meta name="description" content="The complete prompt for building a polished three-station 3D learning world: assets, camera, interactions, explanations, testing, and delivery."><title>The Full Build Prompt — Build a Learning World</title><link rel="stylesheet" href="/styles.css"><script src="/prompt.js" defer></script></head>
+<head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f6f3eb"><meta name="description" content="The complete prompt for building a polished three-station 3D learning world: assets, camera, interactions, explanations, testing, and delivery."><title>The Full Build Prompt — Build a Learning World</title><link rel="stylesheet" href="/styles.css"><script src="/prompt.js" defer></script><style>
+/* === ARCKHÉ Responsive === */
+@media (max-width: 768px) {
+    body { font-size: 15px; }
+    .wrap, .container, .maxw { padding: 0 1rem; }
+    h1 { font-size: 1.8rem; }
+    h2 { font-size: 1.4rem; }
+    h3 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .nav, .menu { flex-wrap: wrap; }
+    .btn, .cta { width: 100%; text-align: center; }
+    .hero, .banner { padding: 2rem 1rem; }
+    table { display: block; overflow-x: auto; }
+    pre { font-size: 0.8rem; overflow-x: auto; }
+    img, video { max-width: 100%; height: auto; }
+}
+@media (max-width: 480px) {
+    body { font-size: 14px; }
+    h1 { font-size: 1.5rem; }
+    h2 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .btn, .cta { padding: 0.7rem 1rem; }
+}
+@media (min-width: 1200px) {
+    .wrap, .container { max-width: 1100px; margin: 0 auto; }
+}
+/* Viewport meta (se não existir) */
+</style>
+</head>
 <body class="prompt-page"><a class="skip-link" href="#fullPrompt">Skip to the prompt</a><header class="site-header"><a class="brand" href="/" aria-label="Build a learning world, home"><span class="brand-mark">EA</span><span>THE WORLDBUILDING<br><strong>FIELD GUIDE</strong></span></a><nav aria-label="Main navigation"><a href="/">Back to the guide</a><a class="prompt-link" href="/prompt/" aria-current="page">Full build prompt</a></nav></header>
 <main class="prompt-main"><div class="prompt-intro"><span class="eyebrow">THE COMPLETE BUILD BRIEF</span><h1>Give your agent<br><em>a world to build.</em></h1><p class="lead">A complete example for the Claude workshop. Change the project brief to make it yours.</p><div class="prompt-instructions"><div><span>01</span><p><strong>Attach your references.</strong> Add an identity image, a 3D depth reference, and the experience you want to learn from.</p></div><div><span>02</span><p><strong>Edit the first section.</strong> Replace the subject, audience, mascot, and three principles. The Claude example works as written.</p></div><div><span>03</span><p><strong>Paste into a coding agent.</strong> The prompt expects local file, terminal, Blender, and browser access. A plain text-only chat cannot execute the build.</p></div></div></div>
 <div class="prompt-toolbar"><div><span class="eyebrow">READY TO COPY</span><p id="promptMeta">Complete prompt · loading…</p></div><div class="copy-actions"><button class="primary-button" id="copyPrompt" disabled>Copy full prompt <span aria-hidden="true">⧉</span></button><a class="download-link" href="/assets/learning-world-build-prompt.txt" download="learning-world-build-prompt.txt">Download .txt <span aria-hidden="true">↓</span></a></div><p class="copy-status" id="copyStatus" role="status" aria-live="polite"></p></div>
