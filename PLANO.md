@@ -1,6 +1,6 @@
 # PLANO ê¢â¬â astra3dany: um mundo 3D pra ensinar qualquer coisa
 
-**SuposiêÂ§êÂ£o (o assunto nêÂ£o foi especificado):** o primeiro mundo ensina **"IA no dia a dia: 3 hêÂ¡bitos que evitam problemas"**, em portuguêÂªs, pra pêÂºblico adulto leigo (perfil ARCKHê). MantêÂ©m a receita do guia (trêÂªs mecanismos comprovadamente legêÂ­veis em close-up: portêÂ£o, gavetas, conferêÂªncia) e troca a liêÂ§êÂ£o. Todo o texto e a definiêÂ§êÂ£o das estaêÂ§êÂµes ficam em `game/src/mundo.config.js`, entêÂ£o trocar o assunto êÂ© editar um arquivo.
+**SuposiêÂ§êÂ£o (o assunto nêÂ£o foi especificado):** o primeiro mundo ensina **"IA no dia a dia: 3 hêÂ¡bitos que evitam problemas"**, em portuguêÂªs, pra pêÂºblico adulto leigo (perfil ARCKHÉ). MantêÂ©m a receita do guia (trêÂªs mecanismos comprovadamente legêÂ­veis em close-up: portêÂ£o, gavetas, conferêÂªncia) e troca a liêÂ§êÂ£o. Todo o texto e a definiêÂ§êÂ£o das estaêÂ§êÂµes ficam em `game/src/mundo.config.js`, entêÂ£o trocar o assunto êÂ© editar um arquivo.
 
 ## Resultado
 
