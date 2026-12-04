@@ -15,7 +15,7 @@ const $ = (id) => document.getElementById(id);
 const canvas = $('world');
 const R = MUNDO.ritmo;
 
-// ---------- engine, cena, cêÂ¢mera ----------
+// ---------- engine, cena, câmera ----------
 const engine = new Engine(canvas, true, { preserveDrawingBuffer: true, stencil: true }, true);
 const scene = new Scene(engine);
 scene.useRightHandedSystem = true;
@@ -33,7 +33,7 @@ const state = {
 let estacoes = []; let mascote = null; let ctrl = null; let pedestais = [];
 const ancoras = MUNDO.estacoes.map((e) => new Vector3(e.x - 0.95, 0, 1.35));
 
-// ---------- cêÂ¢mera: poses e tween ----------
+// ---------- câmera: poses e tween ----------
 const poseDe = (p) => ({ position: [...p.position], target: [...p.target], fov: p.fov });
 function aplicarPose(p) {
   camera.position = Vector3.FromArray(p.position); alvo.copyFrom(Vector3.FromArray(p.target)); camera.setTarget(alvo);
@@ -55,7 +55,7 @@ function tickTween(dt) {
   if (r >= 1) state.tween = null;
 }
 
-// ---------- painêÂ©is ----------
+// ---------- painéis ----------
 function mostrarPainel(id) {
   for (const p of document.querySelectorAll('.painel')) p.hidden = p.id !== id;
   document.body.dataset.view = id; document.querySelector('.sidebar').scrollTop = 0;
@@ -75,7 +75,7 @@ function inicio() {
   mascote?.raiz.setEnabled(true);
   mascote?.irPara(ancoras[0], 0); mascote?.olhar(new Vector3(2, 0, 6));
   mostrarPainel('painelInicio');
-  setTexto('cenaKicker', 'UM MUNDO EM MINIATURA'); $('cenaTitulo').innerHTML = 'TrêÂªs mêÂ¡quinas pequenas.<br>TrêÂªs hêÂ¡bitos êÂºteis.';
+  setTexto('cenaKicker', 'UM MUNDO EM MINIATURA'); $('cenaTitulo').innerHTML = 'Três máquinas pequenas.<br>Três hábitos úteis.';
   setTexto('viewLabel', 'O palco inteiro');
   moverCamera(MUNDO.camera.overview, 2); syncNav();
 }
@@ -83,13 +83,13 @@ function inicio() {
 function setFase(fase) {
   const cfg = MUNDO.estacoes[state.ativa];
   state.fase = fase; state.faseT = 0;
-  setTexto('faseLabel', { chegada: '01 / CONHEêâ¡A A MêÂQUINA', aproximar: '02 / OLHE MAIS DE PERTO', demo: '03 / VEJA ACONTECER', resultado: 'A IDEIA PRA LEVAR' }[fase]);
+  setTexto('faseLabel', { chegada: '01 / CONHEÇA A MÁQUINA', aproximar: '02 / OLHE MAIS DE PERTO', demo: '03 / VEJA ACONTECER', resultado: 'A IDEIA PRA LEVAR' }[fase]);
   setTexto('observacao', observacaoDaFase(cfg, fase === 'chegada' ? 'chegando' : fase === 'aproximar' ? 'aproximando' : fase === 'demo' ? 'demo' : 'takeaway', 0));
   $('observacaoBloco').classList.toggle('is-takeaway', fase === 'resultado');
-  setTexto('viewLabel', fase === 'chegada' ? 'Vista da estaêÂ§êÂ£o êÂ· ' + cfg.curto : fase === 'resultado' ? 'DemonstraêÂ§êÂ£o concluêÂ­da' : fase === 'aproximar' ? 'Aproximando' : 'Veja a mêÂ¡quina');
-  $('btnDemo').textContent = fase === 'resultado' ? 'Repetir a demonstraêÂ§êÂ£o' : 'Ver de perto e rodar';
+  setTexto('viewLabel', fase === 'chegada' ? 'Vista da estação · ' + cfg.curto : fase === 'resultado' ? 'Demonstração concluída' : fase === 'aproximar' ? 'Aproximando' : 'Veja a máquina');
+  $('btnDemo').textContent = fase === 'resultado' ? 'Repetir a demonstração' : 'Ver de perto e rodar';
   $('btnDemo').disabled = fase === 'aproximar' || fase === 'demo';
-  mascote?.raiz.setEnabled(fase === 'chegada'); // fora dos close-ups: o mascote nêÂ£o entra no quadro da mêÂ¡quina
+  mascote?.raiz.setEnabled(fase === 'chegada'); // fora dos close-ups: o mascote não entra no quadro da máquina
   if (fase === 'aproximar') moverCamera(cfg.camera.closeStart, R.aproximar);
   if (fase === 'demo') { estacoes[state.ativa].reset(); moverCamera(cfg.camera.closeEnd, R.demo); }
   if (fase === 'resultado') { state.completas[state.ativa] = true; syncNav(); }
@@ -98,13 +98,13 @@ function setFase(fase) {
 function mostrarEstacao(i) {
   state.modo = 'estacao'; state.ativa = i; state.pausado = false; state.tween = null;
   const cfg = MUNDO.estacoes[i];
-  for (const e of estacoes) e.reset(); // troca rêÂ¡pida de estaêÂ§êÂ£o nêÂ£o deixa demo parada no meio
+  for (const e of estacoes) e.reset(); // troca rápida de estação não deixa demo parada no meio
   mostrarPainel('painelEstacao');
-  setTexto('estacaoKicker', `ESTAêâ¡êÆO 0${i + 1} DE 0${MUNDO.estacoes.length}`); setTexto('estacaoTitulo', cfg.titulo); setTexto('estacaoSub', cfg.subtitulo);
+  setTexto('estacaoKicker', `ESTAÇÃO 0${i + 1} DE 0${MUNDO.estacoes.length}`); setTexto('estacaoTitulo', cfg.titulo); setTexto('estacaoSub', cfg.subtitulo);
   setTexto('estacaoExplicacao', cfg.explicacao);
-  $('estacaoSequencia').innerHTML = cfg.sequencia.map((s, j) => `<span>${s}</span>${j < 2 ? '<b>ê¢â â</b>' : ''}`).join('');
+  $('estacaoSequencia').innerHTML = cfg.sequencia.map((s, j) => `<span>${s}</span>${j < 2 ? '<b>→</b>' : ''}`).join('');
   setTexto('guiaNota', `${MUNDO.mascote.nome} diz: ${cfg.chegando}`);
-  $('btnProxima').textContent = i === MUNDO.estacoes.length - 1 ? 'Ver os trêÂªs hêÂ¡bitos ê¢â â' : 'PrêÂ³xima estaêÂ§êÂ£o ê¢â â';
+  $('btnProxima').textContent = i === MUNDO.estacoes.length - 1 ? 'Ver os três hábitos →' : 'Próxima estação →';
   setTexto('cenaKicker', `0${i + 1} / ${cfg.curto.toUpperCase()}`); $('cenaTitulo').innerHTML = '';
   mascote?.irPara(ancoras[i], 2); mascote?.olhar(estacoes[i].foco);
   setFase('chegada'); moverCamera(cfg.camera.wide, 2.2); syncNav();
@@ -120,11 +120,11 @@ function recap() {
 }
 
 // ---------- World Tour (cARCKHê) ----------
-// No tour a cena êÂ© renderizada num viewport reservado: ao lado do card (desktop) ou acima dele (mobile), pra o card nunca cobrir a demonstraêÂ§êÂ£o.
+// No tour a cena é renderizada num viewport reservado: ao lado do card (desktop) ou acima dele (mobile), pra o card nunca cobrir a demonstração.
 function ajustarViewportTour() {
   if (state.modo !== 'tour') { camera.viewport = new Viewport(0, 0, 1, 1); return; }
   const temCard = !$('tourCard').hidden;
-  // desktop: cena nos 66% da esquerda, card êÂ  direita. Celular: o CSS encurta o canvas e pêÂµe o card embaixo (viewport inteiro).
+  // desktop: cena nos 66% da esquerda, card à direita. Celular: o CSS encurta o canvas e põe o card embaixo (viewport inteiro).
   if (temCard && innerWidth > 760) camera.viewport = new Viewport(0, 0, 0.66, 1);
   else camera.viewport = new Viewport(0, 0, 1, 1);
 }
@@ -149,7 +149,7 @@ function atualizarTour() {
   mascote?.raiz.setEnabled(!cue || cue.fase === 'chegando');
   if (!cue) {
     $('tourCard').hidden = true; $('tourUI').classList.remove('tem-card'); ajustarViewportTour();
-    setTexto('tourKicker', state.tourT < R.intro ? 'WORLD TOUR êÂ· CHEGANDO' : 'WORLD TOUR êÂ· O PALCO INTEIRO');
+    setTexto('tourKicker', state.tourT < R.intro ? 'WORLD TOUR · CHEGANDO' : 'WORLD TOUR · O PALCO INTEIRO');
     setTexto('tourLegenda', state.tourT < R.intro ? MUNDO.intro : MUNDO.recap.titulo);
     if (state.tourT >= TOUR_ESTACOES.at(-1).fim && state.tourEstacaoAtual !== 'fim') { state.tourEstacaoAtual = 'fim'; mascote?.irPara(new Vector3(2.1, 0, 1.25), 2.5); mascote?.olhar(new Vector3(5, 1, 8)); }
     return;
@@ -161,12 +161,12 @@ function atualizarTour() {
   }
   if (cue.fase === 'demo') { if (state.tourDemoResetada !== cue.index) { estacoes[cue.index].reset(); state.tourDemoResetada = cue.index; } estacoes[cue.index].update(cue.demoTime); }
   else if (cue.fase === 'takeaway') estacoes[cue.index].update(R.demo); // garante o estado final mesmo se o tempo pulou (seek, aba oculta)
-  setTexto('tourKicker', `WORLD TOUR êÂ· ESTAêâ¡êÆO 0${cue.index + 1} DE 0${MUNDO.estacoes.length}`);
+  setTexto('tourKicker', `WORLD TOUR · ESTAÇÃO 0${cue.index + 1} DE 0${MUNDO.estacoes.length}`);
   $('tourCard').hidden = false; $('tourUI').classList.add('tem-card'); ajustarViewportTour();
   setTexto('cardEyebrow', `0${cue.index + 1} / ${cfg.nome.toUpperCase()}`); setTexto('cardTitulo', cfg.titulo);
   setTexto('cardExplicacao', cfg.explicacao);
-  $('cardSequencia').innerHTML = cfg.sequencia.map((s, j) => `<span>${s}</span>${j < 2 ? '<b>ê¢â â</b>' : ''}`).join('');
-  setTexto('cardRotulo', cue.fase === 'chegando' ? 'O QUE VOCêÅ  ESTêÂ VENDO' : cue.fase === 'takeaway' ? 'O QUE LEMBRAR' : 'O QUE ESTêÂ ACONTECENDO');
+  $('cardSequencia').innerHTML = cfg.sequencia.map((s, j) => `<span>${s}</span>${j < 2 ? '<b>→</b>' : ''}`).join('');
+  setTexto('cardRotulo', cue.fase === 'chegando' ? 'O QUE VOCÊ ESTÁ VENDO' : cue.fase === 'takeaway' ? 'O QUE LEMBRAR' : 'O QUE ESTÁ ACONTECENDO');
   setTexto('cardObservacao', cue.observacao); $('cardObservacaoBloco').classList.toggle('is-takeaway', cue.fase === 'takeaway');
   atualizarDados(cue.index);
 }
@@ -174,7 +174,7 @@ function atualizarTour() {
 function atualizarDados(i = state.ativa) {
   const e = estacoes[i]; const el = state.modo === 'tour' ? $('cardDados') : $('estacaoDados');
   if (!e?.dados) { $('cardDados').hidden = true; $('estacaoDados').hidden = true; return; }
-  el.hidden = false; el.textContent = `Resposta agora: total ${e.dados.total} êÂ· data ${e.dados.data}`;
+  el.hidden = false; el.textContent = `Resposta agora: total ${e.dados.total} · data ${e.dados.data}`;
 }
 
 // ---------- loop ----------
@@ -233,8 +233,8 @@ async function init() {
   catch (err) { console.error('mascote', err); $('avisoMascote').hidden = false; }
   palco.ctx.registrarSombras();
   ctrl = anexarControles(canvas, camera, alvo, {
-    onUser: () => { state.usuarioCamera = true; state.tween = null; setTexto('viewLabel', 'CêÂ¢mera livre êÂ· arraste, role, shift+arraste'); },
-    onReset: () => { state.usuarioCamera = false; if (state.modo === 'estacao') moverCamera(MUNDO.estacoes[state.ativa].camera.wide, 1); else moverCamera(state.modo === 'recap' ? MUNDO.camera.final : MUNDO.camera.overview, 1); setTexto('viewLabel', state.modo === 'estacao' ? 'Vista da estaêÂ§êÂ£o êÂ· ' + MUNDO.estacoes[state.ativa].curto : 'O palco inteiro'); },
+    onUser: () => { state.usuarioCamera = true; state.tween = null; setTexto('viewLabel', 'Câmera livre · arraste, role, shift+arraste'); },
+    onReset: () => { state.usuarioCamera = false; if (state.modo === 'estacao') moverCamera(MUNDO.estacoes[state.ativa].camera.wide, 1); else moverCamera(state.modo === 'recap' ? MUNDO.camera.final : MUNDO.camera.overview, 1); setTexto('viewLabel', state.modo === 'estacao' ? 'Vista da estação · ' + MUNDO.estacoes[state.ativa].curto : 'O palco inteiro'); },
     onClick: (e) => {
       if (state.modo === 'tour') return;
       const pick = scene.pick(scene.pointerX, scene.pointerY, (m) => estacoes.some((est) => est.pick.includes(m)));
@@ -246,10 +246,10 @@ async function init() {
   engine.setHardwareScalingLevel(1 / Math.min(devicePixelRatio || 1, 2));
   ligarEventos();
   // textos fixos
-  setTexto('marcaTitulo', MUNDO.titulo); setTexto('marcaSub', `${MUNDO.marca} êÂ· mundo de aprendizagem`); document.title = `${MUNDO.titulo} ê¢â¬â ${MUNDO.marca}`;
+  setTexto('marcaTitulo', MUNDO.titulo); setTexto('marcaSub', `${MUNDO.marca} · mundo de aprendizagem`); document.title = `${MUNDO.titulo} — ${MUNDO.marca}`;
   setTexto('inicioTitulo', MUNDO.subtitulo); setTexto('inicioIntro', MUNDO.intro);
   $('inicioRota').innerHTML = MUNDO.estacoes.map((e, i) => `<li><span>0${i + 1}</span><div><strong>${e.nome}</strong><p>${e.principio}</p></div></li>`).join('');
-  document.querySelectorAll('.estacao-botao').forEach((b, i) => (b.textContent = `0${i + 1} êÂ· ${MUNDO.estacoes[i].curto}`));
+  document.querySelectorAll('.estacao-botao').forEach((b, i) => (b.textContent = `0${i + 1} · ${MUNDO.estacoes[i].curto}`));
   setTexto('recapTitulo', MUNDO.recap.titulo); setTexto('recapTexto', MUNDO.recap.texto);
   $('recapLista').innerHTML = MUNDO.estacoes.map((e, i) => `<li><span>0${i + 1}</span><div><strong>${e.principio}</strong><p>${e.takeaway}</p></div></li>`).join('');
   $('listaFontes').innerHTML = MUNDO.fontes.map((f) => `<li><a href="${f.url}" target="_blank" rel="noopener">${f.rotulo}</a></li>`).join('');
@@ -259,9 +259,9 @@ async function init() {
   const amostras = []; let acc = 0;
   engine.runRenderLoop(() => {
     const dt = Math.min(0.1, engine.getDeltaTime() / 1000); tick(dt); scene.render();
-    if (diag && !document.hidden) { amostras.push(dt * 1000); if (amostras.length > 600) amostras.shift(); acc += dt; if (acc > 1) { const s = [...amostras].sort((a, b) => a - b); const fps = 1000 / (amostras.reduce((a, b) => a + b, 0) / amostras.length); $('diagnostics').textContent = `${fps.toFixed(1)} fps êÂ· p95 ${s[Math.floor(s.length * 0.95)].toFixed(1)} ms êÂ· ${scene.getActiveMeshes().length} meshes êÂ· ${engine.getRenderWidth()}êâ${engine.getRenderHeight()}`; $('diagnostics').dataset.fps = fps.toFixed(1); acc = 0; } }
+    if (diag && !document.hidden) { amostras.push(dt * 1000); if (amostras.length > 600) amostras.shift(); acc += dt; if (acc > 1) { const s = [...amostras].sort((a, b) => a - b); const fps = 1000 / (amostras.reduce((a, b) => a + b, 0) / amostras.length); $('diagnostics').textContent = `${fps.toFixed(1)} fps · p95 ${s[Math.floor(s.length * 0.95)].toFixed(1)} ms · ${scene.getActiveMeshes().length} meshes · ${engine.getRenderWidth()}×${engine.getRenderHeight()}`; $('diagnostics').dataset.fps = fps.toFixed(1); acc = 0; } }
   });
 }
 new ResizeObserver(() => { engine.resize(); if (state.modo === 'tour') atualizarTour(); else if (state.ultimaPose && !state.tween && !state.usuarioCamera) aplicarPose(state.ultimaPose); }).observe(canvas);
 window.__astra = { state, camera, mostrarEstacao, setFase, iniciarTour, sairTour, inicio, recap, get estacoes() { return estacoes; } };
-init().catch((err) => { console.error(err); $('loading').innerHTML = 'O mundo 3D nêÂ£o carregou. <button onclick="location.reload()">Recarregar</button>'; });
+init().catch((err) => { console.error(err); $('loading').innerHTML = 'O mundo 3D não carregou. <button onclick="location.reload()">Recarregar</button>'; });

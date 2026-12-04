@@ -120,7 +120,7 @@ body.cARCKHê .sidebar, body.cARCKHê .cena-rotulo, body.cARCKHê .camera-
   .camera-tools { left: 16px; right: 16px; bottom: 36px; } .camera-tools p { font-size: 9.5px; }
   .cena-rodape { left: 16px; bottom: 12px; }
   .sidebar { border-left: 0; border-top: 1px solid var(--linha); padding: 20px 16px 16px; }
-  /* cARCKHê no celular: sem cabeêÂ§alho, cena nos 45% de cima, card fixo embaixo ê¢â¬â nunca por cima da demonstraêÂ§êÂ£o */
+  /* cARCKHê no celular: sem cabeçalho, cena nos 45% de cima, card fixo embaixo — nunca por cima da demonstração */
   body.cARCKHê .topo { display: none; }
   body.cARCKHê .app { height: 100dvh; }
   body.cARCKHê .viewport { height: 45dvh; min-height: 0; }
