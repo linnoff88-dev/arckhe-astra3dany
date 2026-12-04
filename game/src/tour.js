@@ -3,7 +3,7 @@ import { MUNDO } from './mundo.config.js';
 
 const R = MUNDO.ritmo;
 
-// Capítulos por estaçêo: chegar (wide) → aproximar (closeStart) → demo (closeStart→closeEnd) → segurar (closeEnd parado).
+// Capítulos por estação: chegar (wide) → aproximar (closeStart) → demo (closeStart→closeEnd) → segurar (closeEnd parado).
 export const TOUR_ESTACOES = MUNDO.estacoes.map((e, index) => {
   const chegada = R.intro + index * (R.chegar + R.aproximar + R.demo + R.segurar);
   const close = chegada + R.chegar;
@@ -15,7 +15,7 @@ export const TOUR_ESTACOES = MUNDO.estacoes.map((e, index) => {
 
 function shots() {
   // intro: push-in lento da vista final pra overview; em `chegada` a câmera ainda está na pose anterior
-  // e viaja até a vista ampla durante "chegar"; em `close` começa a aproximaçêo; em `demo` já está no close-up.
+  // e viaja até a vista ampla durante "chegar"; em `close` começa a aproximação; em `demo` já está no close-up.
   const lista = [{ at: 0, ...MUNDO.camera.final }, { at: R.intro, ...MUNDO.camera.overview, still: true }];
   for (const [i, e] of MUNDO.estacoes.entries()) {
     const t = TOUR_ESTACOES[i];
@@ -27,7 +27,7 @@ function shots() {
   const ultimo = TOUR_ESTACOES.at(-1).fim;
   lista.push({ at: ultimo + R.saida / 2, ...MUNDO.camera.mascote });
   lista.push({ at: ultimo + R.saida, ...MUNDO.camera.final, still: true });
-  // remove duplicatas de tempo mantendo a última definiçêo
+  // remove duplicatas de tempo mantendo a última definição
   const porTempo = new Map();
   for (const s of lista) porTempo.set(s.at, s);
   return [...porTempo.values()].sort((a, b) => a.at - b.at);
@@ -60,7 +60,7 @@ export function amostrarTour(t, reducedMotion = false) {
   };
 }
 
-// Qual estaçêo, fase e frase mostrar no card no segundo `t`. null fora das estações.
+// Qual estação, fase e frase mostrar no card no segundo `t`. null fora das estações.
 export function cueDoTour(t) {
   const est = TOUR_ESTACOES.find((s) => t >= s.chegada && t < s.fim);
   if (!est) return null;

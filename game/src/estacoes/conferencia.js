@@ -1,5 +1,5 @@
-// Estaçêo 3 — A conferência. Formato passa; a conferência com a fonte muda o total de 100 pra 90
-// e deixa a data em aberto (a fonte nêo dá data). Valores também ficam legíveis em HTML via `dados`.
+// Estação 3 — A conferência. Formato passa; a conferência com a fonte muda o total de 100 pra 90
+// e deixa a data em aberto (a fonte não dá data). Valores também ficam legíveis em HTML via `dados`.
 import { Vector3, TransformNode } from '@babylonjs/core';
 
 const lerp = (a, b, k) => a + (b - a) * k;
@@ -20,7 +20,7 @@ export function criarConferencia(ctx, pedestal, cfg) {
   const resposta = ctx.placa('c-resposta', [-0.52, 0.5, -0.065], 0.74, 0.54, textoResposta(d.antes), { parent: raiz, fundo: '#fbfaf5', cor: '#1c211f', fonte: 0.6, px: 320 });
   ctx.placa('c-fonte', [0.52, 0.5, -0.065], 0.74, 0.54, `FONTE\n${d.fonte}\ndata: —`, { parent: raiz, fundo: '#fbfaf5', cor: '#1c211f', fonte: 0.6, px: 320 });
 
-  // quadro de inspeçêo (moldura fina que varre a resposta)
+  // quadro de inspeção (moldura fina que varre a resposta)
   const quadro = new TransformNode('c-quadro', scene); quadro.parent = raiz; quadro.position = new Vector3(-0.52, 0.72, 0.0);
   ctx.box('c-q1', [0, 0.06, 0], [0.8, 0.02, 0.02], mats.amarelo, { parent: quadro, sombra: false });
   ctx.box('c-q2', [0, -0.06, 0], [0.8, 0.02, 0.02], mats.amarelo, { parent: quadro, sombra: false });

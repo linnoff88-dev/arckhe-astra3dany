@@ -1,4 +1,4 @@
-# Transcriçêo do vídeo (17m45s) — How to Build Interactive 3D Worlds to Teach Anything with Astra
+# Transcrição do vídeo (17m45s) — How to Build Interactive 3D Worlds to Teach Anything with Astra
 
 Modelo: openai-whisper turbo (local)
 

@@ -1,4 +1,4 @@
-// Exploraçêo livre: orbit (arrastar), pan (shift/botêo direito/dois dedos), zoom (roda/pinça/botões), teclado, reset.
+// Exploração livre: orbit (arrastar), pan (shift/botão direito/dois dedos), zoom (roda/pinça/botões), teclado, reset.
 // A câmera é uma FreeCamera sem inputs próprios; aqui mexemos em position + alvo e chamamos setTarget.
 import { Vector3 } from '@babylonjs/core';
 

@@ -1,4 +1,4 @@
-// Mascote "Any": guia do mundo. Procedural em Babylon (Blender nêo está disponível nesta máquina).
+// Mascote "Any": guia do mundo. Procedural em Babylon (Blender não está disponível nesta máquina).
 // Se MUNDO.mascote.glb apontar pra um arquivo em public/assets, o GLB é carregado no lugar.
 import { Vector3, Color3, TransformNode, SceneLoader, MeshBuilder, StandardMaterial } from '@babylonjs/core';
 
@@ -46,7 +46,7 @@ export async function criarMascote(ctx, cfg) {
   }
   tamanhoPasso = 0.07;
 
-  // Sombra de contato simples (disco escuro semitransparente) — ancora o mascote no chêo em qualquer luz.
+  // Sombra de contato simples (disco escuro semitransparente) — ancora o mascote no chão em qualquer luz.
   const disco = MeshBuilder.CreateDisc('m-sombra', { radius: 0.42, tessellation: 32 }, scene);
   const dm = new StandardMaterial('m-sombra-mat', scene); dm.diffuseColor = Color3.Black(); dm.alpha = 0.14; dm.specularColor = Color3.Black();
   disco.material = dm; disco.rotation.x = Math.PI / 2; disco.position.y = 0.006; disco.parent = raiz;
