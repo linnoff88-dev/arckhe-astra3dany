@@ -96,8 +96,8 @@ Regra do guia: *mude o assunto, mantenha a receita*. Uma estação = um princíp
 
 `npm run build` gera `app/` (estático, caminhos relativos). O repositório serve pelo **GitHub Pages a partir da raiz da branch `main`**, então basta commitar `app/` e o `guia/` e fazer push:
 
-- App: `https://linnoff88-dev.github.io/arckhe-astra3dany/app/`
-- Guia: `https://linnoff88-dev.github.io/arckhe-astra3dany/guia/`
+- App: `https://linnoff88-dev.github.io/arckhe-astra3dany/app/
+- Guia: `https://linnoff88-dev.github.io/arckhe-astra3dany/guia/
 
 Serve igualmente em Vercel, Netlify ou Here.Now apontando pra pasta `app/`. Publique sempre o build que foi inspecionado no `npm run preview`.
 
