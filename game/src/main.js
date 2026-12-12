@@ -119,7 +119,7 @@ function recap() {
   $('painelRecap').querySelector('h1').focus({ preventScroll: true });
 }
 
-// ---------- World Tour (cARCKHê) ----------
+// ---------- World Tour (cinema) ----------
 // No tour a cena é renderizada num viewport reservado: ao lado do card (desktop) ou acima dele (mobile), pra o card nunca cobrir a demonstração.
 function ajustarViewportTour() {
   if (state.modo !== 'tour') { camera.viewport = new Viewport(0, 0, 1, 1); return; }
@@ -132,12 +132,12 @@ function iniciarTour() {
   state.modo = 'tour'; state.tourT = 0; state.pausado = false; state.tween = null; state.usuarioCamera = false; state.tourEstacaoAtual = -1; state.tourDemoResetada = -1;
   for (const e of estacoes) e.reset();
   mascote?.irPara(ancoras[0], 0); mascote?.olhar(estacoes[0].foco);
-  document.body.classList.add('cARCKHê'); $('tourUI').hidden = false; $('tourCard').hidden = true; canvas.tabIndex = -1;
+  document.body.classList.add('cinema'); $('tourUI').hidden = false; $('tourCard').hidden = true; canvas.tabIndex = -1;
   $('btnTourPausa').textContent = 'Pausar'; $('btnCardPausa').textContent = 'Pausar pra ler'; syncVelocidade();
   engine.resize(); atualizarTour(); $('tourUI').focus({ preventScroll: true });
 }
 function sairTour(concluido = false) {
-  document.body.classList.remove('cARCKHê'); $('tourUI').hidden = true; $('tourCard').hidden = true; canvas.tabIndex = 0; engine.resize();
+  document.body.classList.remove('cinema'); $('tourUI').hidden = true; $('tourCard').hidden = true; canvas.tabIndex = 0; engine.resize();
   state.pausado = false; state.modo = 'inicio'; ajustarViewportTour();
   if (concluido) { state.completas = state.completas.map(() => true); recap(); } else inicio();
 }
