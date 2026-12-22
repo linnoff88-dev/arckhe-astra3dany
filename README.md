@@ -122,3 +122,11 @@ docs/                         post, guia, prompt, transcrição, síntese
 ## Créditos
 
 Receita, ritmo e checklist: [Build a Learning World](https://build-a-learning-world.markkashef.chatgpt.site/) e o repo [promptadvisers/early-ai-dopters](https://github.com/promptadvisers/early-ai-dopters), de Mark Kashef. Este projeto reimplementa a receita com assunto, textos, mascote e código próprios. Licença MIT.
+
+## Na mesma família (N12)
+
+Outros projetos do núcleo **N12** — 3D, visual e criativo:
+
+- [astra3d](https://linnoff88-dev.github.io/arckhe-astra3d/guia/)
+- [foto-muda-so-o-detalhe](https://linnoff88-dev.github.io/arckhe-foto-muda-so-o-detalhe/guia/)
+- [astra63-lab](https://linnoff88-dev.github.io/arckhe-astra63-lab/guia/)
